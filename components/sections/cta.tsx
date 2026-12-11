@@ -2,7 +2,7 @@
 
 import { useRef } from "react";
 import { motion, useTransform } from "framer-motion";
-import { ArrowUpRight, PhoneCall } from "lucide-react";
+import { ArrowUpRight, Mail } from "lucide-react";
 import { MagneticButton } from "@/components/ui/magnetic-button";
 import { SplitWords } from "@/components/ui/reveal";
 import { useSectionProgress } from "@/lib/use-scroll-progress";
@@ -52,15 +52,15 @@ export function Cta() {
           transition={{ duration: 0.8, delay: 0.42 }}
           className="mt-12 flex flex-wrap items-center justify-center gap-4"
         >
-          <MagneticButton href="#top" variant="secondary">
+          <MagneticButton href="mailto:luckymovejl@gmail.com?subject=Moving%20quote%20request" variant="secondary">
             Book Your Move <ArrowUpRight className="h-4 w-4" />
           </MagneticButton>
           <MagneticButton
-            href="tel:+61406641518"
+            href="mailto:luckymovejl@gmail.com"
             variant="ghost"
             className="text-white"
           >
-            <PhoneCall className="h-4 w-4" /> +61 406 641 518
+            <Mail className="h-4 w-4" /> luckymovejl@gmail.com
           </MagneticButton>
         </motion.div>
       </div>

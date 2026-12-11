@@ -89,7 +89,7 @@ export default function RootLayout({
               url: SITE,
               logo: `${SITE}/media/logo-icon.png`,
               image: `${SITE}/media/hero-poster.jpg`,
-              telephone: "+61406641518",
+              email: "luckymovejl@gmail.com",
               description:
                 "Sydney-based removalist company offering residential moving, furniture removals, packing and interstate moves — built around careful handling and customer care.",
               address: {

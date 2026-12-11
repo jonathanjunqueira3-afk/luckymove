@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { ArrowUpRight, PhoneCall, CheckCircle2 } from "lucide-react";
+import { ArrowUpRight, Mail, CheckCircle2 } from "lucide-react";
 import { MagneticButton } from "@/components/ui/magnetic-button";
 import { Reveal, SplitWords, Stagger, StaggerItem } from "@/components/ui/reveal";
 import { Footer } from "@/components/sections/footer";
@@ -499,8 +499,8 @@ export default function AboutPage() {
               <MagneticButton href="/#contact" variant="secondary">
                 Get a Free Quote <ArrowUpRight className="h-4 w-4" />
               </MagneticButton>
-              <MagneticButton href="tel:+61406641518" variant="ghost" className="text-white">
-                <PhoneCall className="h-4 w-4" /> +61 406 641 518
+              <MagneticButton href="mailto:luckymovejl@gmail.com" variant="ghost" className="text-white">
+                <Mail className="h-4 w-4" /> luckymovejl@gmail.com
               </MagneticButton>
             </div>
           </Reveal>
